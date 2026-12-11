@@ -1,5 +1,10 @@
 {
   "/api/storefront/offers/route": "app/api/storefront/offers/route.js",
   "/api/me/route": "app/api/me/route.js",
-  "/page": "app/page.js"
+  "/api/checkout/settings/route": "app/api/checkout/settings/route.js",
+  "/api/checkout/route": "app/api/checkout/route.js",
+  "/page": "app/page.js",
+  "/products/page": "app/products/page.js",
+  "/cart/page": "app/cart/page.js",
+  "/login/page": "app/login/page.js"
 }
