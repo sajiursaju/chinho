@@ -5,7 +5,7 @@ import ProductCard from "@/components/ProductCard";
 import HomepageHeroCarousel from "@/components/HomepageHeroCarousel";
 import { getHomeProducts, HOME_PRODUCT_COUNT } from "@/lib/products";
 import { getHomepageSlides } from "@/lib/homepageSlides";
-
+export const dynamic = 'force-dynamic';
 export const revalidate = 60;
 
 export default async function HomePage() {
